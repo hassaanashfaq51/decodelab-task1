@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="TaskFlow is a modern responsive task management platform showcasing semantic HTML5, CSS3, and Vanilla JavaScript with a clean, accessible, and mobile-first interface." />
+  <meta name="keywords" content="task management, SaaS, productivity, project management, team collaboration" />
+  <meta name="author" content="Muhammad Hassaan Ashfaq" />
+  <title>TaskFlow | Modern Task Management Platform</title>
+
+  <!-- ===================== FAVICON ===================== -->
+  <!-- SVG favicon — primary, best quality, all modern browsers -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <!-- PNG favicon — fallback for older browsers -->
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon.png" />
+  <!-- ICO favicon — legacy fallback -->
+  <link rel="shortcut icon" type="image/x-icon" href="assets/icons/favicon.ico" />
+  <!-- Apple Touch Icon — home screen on iOS -->
+  <link rel="apple-touch-icon" href="assets/icons/favicon.png" />
+  <!-- Theme color for mobile browser chrome -->
+  <meta name="theme-color" content="#A5856F" />
+
+  <!-- Google Fonts: Montserrat (headings) + Roboto (body) — weights 400, 600, 700 only -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== SKIP LINK (Accessibility) ===================== -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ===================== STICKY HEADER ===================== -->
+  <header class="site-header" id="site-header" role="banner">
+    <div class="container header-inner">
+
+      <!-- Logo -->
+      <a href="#home" class="logo" aria-label="TaskFlow home">
+        <span class="logo-icon" aria-hidden="true">&#10003;</span>
+        <span class="logo-text">TaskFlow</span>
+      </a>
+
+      <!-- Primary Navigation -->
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list" role="list">
+          <li><a href="#home"        class="nav-link" data-section="home">Home</a></li>
+          <li><a href="#features"    class="nav-link" data-section="features">Features</a></li>
+          <li><a href="#how-it-works" class="nav-link" data-section="how-it-works">How It Works</a></li>
+          <li><a href="#stats"       class="nav-link" data-section="stats">Stats</a></li>
+          <li><a href="#testimonials" class="nav-link" data-section="testimonials">Testimonials</a></li>
+          <li><a href="#faq"         class="nav-link" data-section="faq">FAQ</a></li>
+          <li><a href="#contact"     class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="header-actions">
+        <!-- Dark/Light Theme Toggle -->
+        <button
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Toggle dark mode"
+          aria-pressed="false"
+          type="button"
+        >
+          <span class="theme-icon theme-icon--sun" aria-hidden="true">&#9728;</span>
+          <span class="theme-icon theme-icon--moon" aria-hidden="true">&#9790;</span>
+        </button>
+
+        <!-- CTA Button -->
+        <a href="#contact" class="btn btn--primary">Get Started Free</a>
+
+        <!-- Mobile Menu Toggle -->
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          type="button"
+        >
+          <span class="hamburger" aria-hidden="true"></span>
+          <span class="hamburger" aria-hidden="true"></span>
+          <span class="hamburger" aria-hidden="true"></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ===================== MAIN CONTENT ===================== -->
+  <main id="main-content">
+
+    <!-- ===== 1. HERO SECTION ===== -->
+    <section class="hero" id="home" aria-labelledby="hero-heading">
+      <div class="container hero-inner">
+
+        <div class="hero-content">
+          <span class="hero-badge" aria-label="Platform description">🚀 Organize Work Smarter</span>
+          <h1 class="hero-heading" id="hero-heading">
+            Manage Your Work,<br />
+            <span class="text-accent">Not Your Tools</span>
+          </h1>
+          <p class="hero-description">
+            TaskFlow helps modern teams organize projects, assign tasks, and hit
+            deadlines — all in one clean, distraction-free workspace.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn--primary btn--large">Start For Free</a>
+            <a href="#how-it-works" class="btn btn--outline btn--large">See How It Works</a>
+          </div>
+          <p class="hero-note">No credit card required &mdash; Free forever plan available</p>
+        </div>
+
+        <!-- Hero Illustration (SVG inline for performance) -->
+        <div class="hero-illustration" aria-hidden="true">
+          <div class="illustration-card illustration-card--main">
+            <div class="illus-header">
+              <span class="illus-dot illus-dot--red"></span>
+              <span class="illus-dot illus-dot--yellow"></span>
+              <span class="illus-dot illus-dot--green"></span>
+              <span class="illus-title">My Workspace</span>
+            </div>
+            <div class="illus-tasks">
+              <div class="illus-task illus-task--done">
+                <span class="illus-check">&#10003;</span>
+                <span>Design landing page wireframes</span>
+                <span class="illus-tag illus-tag--design">Design</span>
+              </div>
+              <div class="illus-task illus-task--active">
+                <span class="illus-check illus-check--empty"></span>
+                <span>Implement responsive layout</span>
+                <span class="illus-tag illus-tag--dev">Dev</span>
+              </div>
+              <div class="illus-task">
+                <span class="illus-check illus-check--empty"></span>
+                <span>Write unit tests for API</span>
+                <span class="illus-tag illus-tag--qa">QA</span>
+              </div>
+              <div class="illus-task">
+                <span class="illus-check illus-check--empty"></span>
+                <span>Deploy to production</span>
+                <span class="illus-tag illus-tag--ops">Ops</span>
+              </div>
+            </div>
+            <div class="illus-footer">
+              <span class="illus-progress-label">Sprint Progress</span>
+              <div class="illus-progress-bar" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100">
+                <div class="illus-progress-fill" style="width: 65%;"></div>
+              </div>
+              <span class="illus-progress-value">65%</span>
+            </div>
+          </div>
+          <!-- Floating badge -->
+          <div class="illustration-badge illustration-badge--tasks">
+            <span class="badge-num">24</span>
+            <span class="badge-label">Tasks Done</span>
+          </div>
+          <div class="illustration-badge illustration-badge--team">
+            <span class="badge-num">8</span>
+            <span class="badge-label">Team Members</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== 2. FEATURES SECTION ===== -->
+    <section class="features section" id="features" aria-labelledby="features-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Features</span>
+          <h2 class="section-title" id="features-heading">Everything Your Team Needs</h2>
+          <p class="section-description">
+            Purpose-built tools to keep your projects on track and your team in sync.
+          </p>
+        </div>
+
+        <div class="features-grid" role="list">
+
+          <article class="feature-card" role="listitem">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Smart Task Scheduling</h3>
+            <p class="feature-description">
+              Automatically prioritize and schedule tasks based on deadlines,
+              dependencies, and team availability. Never miss a deadline again.
+            </p>
+          </article>
+
+          <article class="feature-card" role="listitem">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Real-Time Collaboration</h3>
+            <p class="feature-description">
+              Work together seamlessly with live updates, comments, mentions,
+              and shared workspaces that keep the whole team aligned.
+            </p>
+          </article>
+
+          <article class="feature-card" role="listitem">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Actionable Analytics</h3>
+            <p class="feature-description">
+              Track velocity, burndown, and performance with beautiful dashboards.
+              Make data-driven decisions that improve your team's output.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 3. HOW IT WORKS SECTION ===== -->
+    <section class="how-it-works section section--alt" id="how-it-works" aria-labelledby="how-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Process</span>
+          <h2 class="section-title" id="how-heading">Up and Running in Minutes</h2>
+          <p class="section-description">
+            No complex onboarding. Three steps to a more productive team.
+          </p>
+        </div>
+
+        <ol class="steps-grid" aria-label="How TaskFlow works">
+
+          <li class="step-card">
+            <div class="step-number" aria-hidden="true">01</div>
+            <div class="step-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>
+              </svg>
+            </div>
+            <h3 class="step-title">Create Your Account</h3>
+            <p class="step-description">
+              Sign up in seconds. No credit card needed. Invite your team and set
+              up your first workspace immediately.
+            </p>
+          </li>
+
+          <li class="step-card">
+            <div class="step-number" aria-hidden="true">02</div>
+            <div class="step-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/>
+              </svg>
+            </div>
+            <h3 class="step-title">Add Your Projects</h3>
+            <p class="step-description">
+              Create projects, break work into tasks, assign owners, set due dates,
+              and add labels. Everything stays organized automatically.
+            </p>
+          </li>
+
+          <li class="step-card">
+            <div class="step-number" aria-hidden="true">03</div>
+            <div class="step-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+              </svg>
+            </div>
+            <h3 class="step-title">Ship With Confidence</h3>
+            <p class="step-description">
+              Track progress in real time, spot blockers early, and celebrate every
+              milestone. Deliver on time, every time.
+            </p>
+          </li>
+
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== 4. STATISTICS SECTION ===== -->
+    <section class="stats section" id="stats" aria-labelledby="stats-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">By the Numbers</span>
+          <h2 class="section-title" id="stats-heading">Trusted by Teams Worldwide</h2>
+        </div>
+
+        <div class="stats-grid">
+
+          <div class="stat-card">
+            <p class="stat-number" data-target="50000" aria-live="polite">0</p>
+            <p class="stat-suffix">+</p>
+            <p class="stat-label">Active Users</p>
+          </div>
+
+          <div class="stat-card">
+            <p class="stat-number" data-target="1200000" aria-live="polite">0</p>
+            <p class="stat-suffix">+</p>
+            <p class="stat-label">Tasks Completed</p>
+          </div>
+
+          <div class="stat-card">
+            <p class="stat-number" data-target="98" aria-live="polite">0</p>
+            <p class="stat-suffix">%</p>
+            <p class="stat-label">Customer Satisfaction</p>
+          </div>
+
+          <div class="stat-card">
+            <p class="stat-number" data-target="150" aria-live="polite">0</p>
+            <p class="stat-suffix">+</p>
+            <p class="stat-label">Countries Served</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 5. TESTIMONIALS SECTION ===== -->
+    <section class="testimonials section section--alt" id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Testimonials</span>
+          <h2 class="section-title" id="testimonials-heading">What Our Customers Say</h2>
+          <p class="section-description">
+            Real feedback from teams that ship faster with TaskFlow.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">
+              <span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            </div>
+            <blockquote class="testimonial-quote">
+              "TaskFlow changed the way our startup operates. We cut meeting time
+              in half and our delivery rate jumped 40% within the first month."
+            </blockquote>
+            <footer class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">AK</div>
+              <div class="author-info">
+                <cite class="author-name">Ali Khan</cite>
+                <span class="author-role">Startup Founder, LaunchBridge</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testimonial-card testimonial-card--featured">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">
+              <span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            </div>
+            <blockquote class="testimonial-quote">
+              "TaskFlow gave our team the clarity we were missing. Onboarding takes
+              under five minutes and everyone was productive from day one."
+            </blockquote>
+            <footer class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">AR</div>
+              <div class="author-info">
+                <cite class="author-name">Ahmad Raza</cite>
+                <span class="author-role">Product Manager, SprintHive</span>
+              </div>
+            </footer>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">
+              <span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            </div>
+            <blockquote class="testimonial-quote">
+              "As a designer, I care deeply about the tools my team uses. TaskFlow
+              is the first task manager that actually feels good to work in every day."
+            </blockquote>
+            <footer class="testimonial-author">
+              <div class="author-avatar" aria-hidden="true">SA</div>
+              <div class="author-info">
+                <cite class="author-name">Sara Ahmed</cite>
+                <span class="author-role">UI/UX Designer, PixelCraft Studio</span>
+              </div>
+            </footer>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 6. FAQ SECTION ===== -->
+    <section class="faq section" id="faq" aria-labelledby="faq-heading">
+      <div class="container faq-container">
+        <div class="section-header">
+          <span class="section-tag">FAQ</span>
+          <h2 class="section-title" id="faq-heading">Frequently Asked Questions</h2>
+          <p class="section-description">
+            Quick answers to the questions we hear most often.
+          </p>
+        </div>
+
+        <div class="faq-list" id="faq-list" role="list">
+
+          <div class="faq-item" role="listitem">
+            <button
+              class="faq-question"
+              aria-expanded="false"
+              aria-controls="faq-answer-1"
+              id="faq-btn-1"
+              type="button"
+            >
+              Is there a free plan available?
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div
+              class="faq-answer"
+              id="faq-answer-1"
+              role="region"
+              aria-labelledby="faq-btn-1"
+              hidden
+            >
+              <p>
+                Yes! Our free plan includes unlimited personal tasks, up to 3 projects,
+                and 2 team members. No credit card is required to get started.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button
+              class="faq-question"
+              aria-expanded="false"
+              aria-controls="faq-answer-2"
+              id="faq-btn-2"
+              type="button"
+            >
+              Can I switch plans at any time?
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div
+              class="faq-answer"
+              id="faq-answer-2"
+              role="region"
+              aria-labelledby="faq-btn-2"
+              hidden
+            >
+              <p>
+                Absolutely. You can upgrade, downgrade, or cancel your plan at any
+                time from your account settings. Changes take effect immediately.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button
+              class="faq-question"
+              aria-expanded="false"
+              aria-controls="faq-answer-3"
+              id="faq-btn-3"
+              type="button"
+            >
+              Does TaskFlow integrate with other tools?
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div
+              class="faq-answer"
+              id="faq-answer-3"
+              role="region"
+              aria-labelledby="faq-btn-3"
+              hidden
+            >
+              <p>
+                TaskFlow integrates with Slack, GitHub, Figma, Google Drive, Notion,
+                and 50+ other tools through our native integrations and public API.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button
+              class="faq-question"
+              aria-expanded="false"
+              aria-controls="faq-answer-4"
+              id="faq-btn-4"
+              type="button"
+            >
+              Is my data secure?
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div
+              class="faq-answer"
+              id="faq-answer-4"
+              role="region"
+              aria-labelledby="faq-btn-4"
+              hidden
+            >
+              <p>
+                Security is our top priority. All data is encrypted in transit (TLS 1.3)
+                and at rest (AES-256). We are SOC 2 Type II compliant and GDPR ready.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button
+              class="faq-question"
+              aria-expanded="false"
+              aria-controls="faq-answer-5"
+              id="faq-btn-5"
+              type="button"
+            >
+              How many team members can I invite?
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div
+              class="faq-answer"
+              id="faq-answer-5"
+              role="region"
+              aria-labelledby="faq-btn-5"
+              hidden
+            >
+              <p>
+                The free plan supports up to 2 members. Pro plans support up to 25
+                members, and our Business plan has no seat limits.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 7. CONTACT SECTION ===== -->
+    <section class="contact section section--alt" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-container">
+
+        <div class="contact-info">
+          <span class="section-tag">Contact Us</span>
+          <h2 class="section-title" id="contact-heading">Let's Start a Conversation</h2>
+          <p class="section-description">
+            Have a question or want to see a demo? Fill out the form and our team
+            will get back to you within one business day.
+          </p>
+          <ul class="contact-details" role="list">
+            <li>
+              <span class="contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </span>
+              <a href="mailto:hassaanashfaq51@gmail.com" class="contact-link">hassaanashfaq51@gmail.com</a>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.44 2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.29 6.29l.95-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </span>
+              <a href="tel:+923116647440" class="contact-link">+92 311 6647440</a>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <span>Vehari, Punjab, Pakistan</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="contact-form-wrapper">
+          <form
+            class="contact-form"
+            id="contact-form"
+            novalidate
+            aria-label="Contact form"
+          >
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name" class="form-label">Full Name <span aria-label="required" class="required-star">*</span></label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  class="form-input"
+                  placeholder="Jane Smith"
+                  autocomplete="name"
+                  required
+                  aria-required="true"
+                  aria-describedby="name-error"
+                />
+                <span class="form-error" id="name-error" role="alert" aria-live="polite"></span>
+              </div>
+              <div class="form-group">
+                <label for="contact-email" class="form-label">Email Address <span aria-label="required" class="required-star">*</span></label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  class="form-input"
+                  placeholder="jane@company.com"
+                  autocomplete="email"
+                  required
+                  aria-required="true"
+                  aria-describedby="email-error"
+                />
+                <span class="form-error" id="email-error" role="alert" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-subject" class="form-label">Subject <span aria-label="required" class="required-star">*</span></label>
+              <input
+                type="text"
+                id="contact-subject"
+                name="subject"
+                class="form-input"
+                placeholder="How can we help?"
+                required
+                aria-required="true"
+                aria-describedby="subject-error"
+              />
+              <span class="form-error" id="subject-error" role="alert" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message" class="form-label">Message <span aria-label="required" class="required-star">*</span></label>
+              <textarea
+                id="contact-message"
+                name="message"
+                class="form-input form-textarea"
+                placeholder="Tell us about your project or question…"
+                rows="5"
+                required
+                aria-required="true"
+                aria-describedby="message-error"
+              ></textarea>
+              <span class="form-error" id="message-error" role="alert" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full-width">
+              Send Message
+              <span class="btn-icon" aria-hidden="true">&#8594;</span>
+            </button>
+
+            <p class="form-success" id="form-success" role="status" aria-live="polite" hidden>
+              &#10003; Thank you! Your message has been sent successfully. We'll get back to you within one business day.
+            </p>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+
+      <div class="footer-brand">
+        <a href="#home" class="logo logo--footer" aria-label="TaskFlow home">
+          <span class="logo-icon" aria-hidden="true">&#10003;</span>
+          <span class="logo-text">TaskFlow</span>
+        </a>
+        <p class="footer-tagline">
+          The modern workspace for high-performing teams.
+        </p>
+        <nav class="social-nav" aria-label="Social media links">
+          <a href="https://www.linkedin.com/in/m-hassaan-578455408" class="social-link" aria-label="Visit M. Hassaan's LinkedIn profile" target="_blank" rel="noopener noreferrer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+        </nav>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation — Product">
+        <h3 class="footer-nav-title">Product</h3>
+        <ul role="list">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#stats">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-nav" aria-label="Footer navigation — Company">
+        <h3 class="footer-nav-title">Company</h3>
+        <ul role="list">
+          <li><a href="#home">About Us</a></li>
+          <li><a href="#features">Blog</a></li>
+          <li><a href="#contact">Careers</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-nav" aria-label="Footer navigation — Legal">
+        <h3 class="footer-nav-title">Legal</h3>
+        <ul role="list">
+          <li><a href="#home">Privacy Policy</a></li>
+          <li><a href="#home">Terms of Service</a></li>
+          <li><a href="#home">Cookie Policy</a></li>
+          <li><a href="#home">Security</a></li>
+        </ul>
+      </nav>
+
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p class="copyright">
+          &copy; <span id="copyright-year">2026</span> TaskFlow. Designed &amp; Developed by Muhammad Hassaan Ashfaq.
+        </p>
+        <p class="footer-credits">
+          Built with &#9825; for teams who ship great work.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll To Top Button -->
+  <button
+    class="scroll-top"
+    id="scroll-top"
+    aria-label="Scroll back to top"
+    type="button"
+    hidden
+  >
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
